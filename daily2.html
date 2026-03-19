@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let students = [
+            { name: "aya", age: 20, gpa: 71, isGraduated: true },
+            { name: "omar", age: 22, gpa: 75, isGraduated: true },
+            { name: "lina", age: 19, gpa: 60, isGraduated: false }];
+
+
+        let max = students[0].gpa;
+
+         for (let s of students) {
+
+            if (s.gpa > max) {
+
+                max = s.gpa;
+           }
+        }   
+
+
+        for (let student of students) {
+             console.log("name:", student.name);
+             console.log("age:", student.age);
+             console.log("gpa:", student.gpa);
+             console.log("graduated:", student.isGraduated);
+
+
+             console.log(typeof student.name);
+             console.log(typeof student.age);
+             console.log(typeof student.gpa);
+             console.log(typeof student.isGraduated);
+
+
+  if (student.gpa < 0 || student.gpa > 100) {
+    console.log("Invalid GPA");
+  } else if (student.gpa >= 90) {
+    console.log("Excellent");
+  } else if (student.gpa >= 70 && student.gpa <= 89) {
+    console.log("Good");
+  } else {
+    console.log("Fail");
+  }
+
+
+
+  if (student.gpa === max) {
+    console.log("Top student found");
+    break;
+  }
+}
+    </script>
+</body>
+</html>
