@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Q1
+        function tellFortune(job,location,partner,children){
+            return ("You will be a"+"\t" + job+ "in"+"\t" +location+ "\t"+ "and married to" +"\t"+partner+ "\t"+"with" +"\t"+children+" kids.")
+        };
+       console.log( tellFortune("doctor", "amman" , "yes",3));
+       
+       //Q2
+       function calculateDogAge(age){
+       return "Your doggie is"+"\t"+age*7 +"\t"+ "years old in dog years!";
+       }
+       console.log(calculateDogAge(2));
+
+       //Q3
+       function calculateSupply(age,mo){
+        let a=(100-age)*mo*360;
+        return ("will need"+"\t" +a+"\t" +"cups of tea to last you until the ripe old age of 100");
+       }
+       console.log(calculateSupply(23,3));
+       //Q4
+       /*function double(cat) {
+        return 2  x;
+        }........[x is used but not defined.]
+        */  
+       /*
+       function double(7) {
+        return 2  7;
+        }.......[Using a number as a parameter]*/;
+
+       /*
+        function double('7') {
+         return 2  'x';
+         }.....[Using a string instead of a variable& Missing multiplication operator]*/
+        
+         //Q5
+         /*
+         fix these functions
+        func double1(x {
+          return 2  x ;
+           }
+
+         functiondouble2 x)
+         return 2  x;
+         }
+
+      function (x) double3 {
+        return 2  x;*/
+    
+    function double1(x){
+        return 2*x;
+    }
+    function double2(x){
+         return 2*x;
+    }
+    function  double3(x) {
+        return 2 * x};
+
+    //Q6
+    function canIGetADrivingLicense(age){
+        if (age>=20){
+            return "yes you can";
+        }
+        else{
+            let a=20-age;
+            return "please come back after"+ "\t"+a +"\t"+"years to get one";
+    }}
+    console.log(canIGetADrivingLicense(25));
+    console.log(canIGetADrivingLicense(15));
+    
+
+    //Q7
+    function sameLength(s1,s2){
+       let a1=s1.length;
+       let a2=s2.length;
+       return a1==a2
+    
+    } 
+     console.log(sameLength("tree","clue"));
+     console.log(sameLength("tree","car"));
+
+     //Q8
+     function average(num1,num2,num3,num4,num5){
+        let sum=num1+num2+num3+num4+num5;
+        let avg= sum/5;
+        return avg;
+     }
+     console.log(average(2,4,5,6,7));
+    </script>
+
+</body>
+</html>
