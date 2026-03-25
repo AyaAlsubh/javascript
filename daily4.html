@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset style="border: 5px solid rgb(0, 0, 0);">
+    <form action="">
+
+        <label for="fname">Name:</label>
+        <input type="text" id="fname" name="fname" ><br><br><br>
+        <label for="lname">Age:</label>
+        <input type="text" id="lname" name="lname" ><br><br><br>
+        <label for="gender"> Gender:</label>
+        <input type="text" id="gender" name="gender"><br><br><br>
+        <label for="b"> birthady:</label>
+        <input type="date" id="b" name="b"><br><br><br>
+        <label for="button"> Upload your image</label>
+        <button>choose file</button>  no file  chosen
+        <hr>
+
+        <label for="des">Description:</label>
+        <input type="text" id="des" name="des" ><br><br><br>
+
+        <label for="mu">Major & Unversity:</label>
+        <input type="text" id="mu" name="mu" ><br><br><br>
+
+        Programming Language
+        
+        <input type="checkbox" id="html" name="html" value="html">
+        <label for="html"> HTML</label>
+        <input type="checkbox" id="css" name="css" value="css">
+        <label for="css"> CSS</label>
+        <input type="checkbox" id="java" name="java" value="java">
+        <label for="java"> JAVA SCRIPT</label><br><br>
+        <hr>
+        <label for="s"> Splings Number</label>
+        <input type="text" name="s" id="s"><br><br><br>
+        <label for="d"> Description of Siblings</label>
+        <input type="text" name="d" id="d"><br><br><br>
+        <input type="submit">
+
+  
+
+        
+</fieldset>
+    </form>
+
+    <script>
+     document.querySelector("form").addEventListener("submit", function(e){
+      e.preventDefault();
+
+    
+    let name = document.getElementById("fname").value;
+    let age = document.getElementById("lname").value;
+    let gender = document.getElementById("gender").value;
+    let date = document.getElementById("b").value;
+    let des = document.getElementById("des").value;
+    let mu = document.getElementById("mu").value;
+    let langs = [];
+    if(document.getElementById("html").checked) langs.push("HTML");
+    if(document.getElementById("css").checked) langs.push("CSS");
+    if(document.getElementById("java").checked) langs.push("JavaScript");
+    let s = document.getElementById("s").value;
+    let d = document.getElementById("d").value;
+
+
+
+
+
+   
+    localStorage.setItem("name", name);
+    localStorage.setItem("age", age);
+    localStorage.setItem("gender", gender);
+    localStorage.setItem("birthday", date);
+    localStorage.setItem("descripation", des);
+    localStorage.setItem("major&uni", mu);
+    /*localStorage.setItem("Programming Language", html);
+    localStorage.setItem("Programming Language", css);
+    localStorage.setItem("Programming Language", java);
+    localStorage.setItem("Splings Number", s);*/
+    
+    localStorage.setItem("programing", langs);
+    localStorage.setItem("Splings Number", s);
+    localStorage.setItem("Description of Siblings",d);
+
+  
+});
+
+
+</script>
+</body>
+</html>

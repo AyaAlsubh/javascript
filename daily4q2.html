@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select id="fontSelect" onchange="update()">
+   <option value="Arial">Arial</option>
+   <option value="Courier New">Courier New</option>
+   <option value="Times New Roman">Times New Roman</option>
+  <option value="Fantasy">Fantasy</option>
+</select>
+
+<select id="sizeSelect" onchange="update()">
+  <option value="10px">10px</option>
+  <option value="20px">20px</option>
+  <option value="30px">30px</option>
+  <option value="40px">40px</option>
+</select>
+
+<label><input type="checkbox" id="bold" onchange="update()"> Bold</label>
+<label><input type="checkbox" id="italic" onchange="update()"> Italic</label>
+<label><input type="checkbox" id="underline" onchange="update()"> Underline</label>
+<br><br>
+<div id="textBox" style="border:1px solid black; padding:30px;">This is sample text</div>
+    
+
+<script>
+function update() {
+  let box = document.getElementById("textBox");
+
+  box.style.fontFamily = document.getElementById("fontSelect").value;
+  box.style.fontSize = document.getElementById("sizeSelect").value;
+
+  box.style.fontWeight = document.getElementById("bold").checked ? "bold" : "normal";
+  box.style.fontStyle = document.getElementById("italic").checked ? "italic" : "normal";
+  box.style.textDecoration = document.getElementById("underline").checked ? "underline" : "none";
+}
+</script>
+</body>
+</html>
